@@ -1,0 +1,6 @@
+AI-POWERED EMPLOYEE INTELLIGENCE SYSTEM
+---------------------------------------
+Accuracy: 0.6800
+Precision: 0.2632
+Recall: 0.0909
+F1 Score: 0.1351

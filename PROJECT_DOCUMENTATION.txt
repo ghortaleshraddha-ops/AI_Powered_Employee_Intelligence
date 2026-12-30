@@ -1,0 +1,30 @@
+
+AI-POWERED EMPLOYEE INTELLIGENCE SYSTEM
+
+PROJECT OVERVIEW:
+An educational Data Science and AI project.
+
+PROJECT MODULES:
+1. Employee Dataset
+2. Data Cleaning
+3. Exploratory Data Analysis
+4. SQL Analysis
+5. Machine Learning
+6. Employee Attrition Prediction
+7. RAG-based HR Information Retrieval
+8. Gemini AI Assistant
+9. Interactive Dashboard
+10. Model Evaluation
+
+TECHNOLOGIES:
+Python, Pandas, NumPy, SQL, SQLite,
+Scikit-learn, Random Forest, RAG,
+Sentence Transformers, Gemini API,
+Matplotlib and Plotly.
+
+LIMITATIONS:
+- Uses synthetic employee data.
+- Gemini API requires available quota.
+- Model is an educational prototype.
+- Predictions should not be used for
+  actual employee hiring or termination decisions.

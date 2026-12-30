@@ -1,0 +1,14 @@
+Feature,Importance
+numeric__MonthlySalary,0.21885800528606814
+numeric__Age,0.18888019590280392
+numeric__Experience,0.1588423174329254
+numeric__WorkLifeBalance,0.07850459126884772
+numeric__PerformanceRating,0.0775944897710693
+numeric__JobSatisfaction,0.07498127031254674
+categorical__OverTime_Yes,0.04882516635686457
+categorical__OverTime_No,0.04810872008558691
+categorical__Department_Finance,0.02184038421122946
+categorical__Department_HR,0.021834749623136973
+categorical__Department_Marketing,0.021403871941961316
+categorical__Department_IT,0.020277905117104804
+categorical__Department_Sales,0.020048332689854797
